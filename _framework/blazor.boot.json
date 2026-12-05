@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "ADV",
   "resources": {
-    "hash": "sha256-a0ejwC/6cQXrArd8zT0iYBbo6Z9jxQaHFoPD2v0/o1I=",
+    "hash": "sha256-7HQ8y3t3+04hPoghY4aosvEB431E4l6BuP4oZMOTGw0=",
     "jsModuleNative": {
       "dotnet.native.8.0.32.0kaykccynv.js": "sha256-6mDkQm8wcqsePLieS1uDjmZJGTlxyzuaoKrjt7Rlztk="
     },
@@ -12,7 +12,7 @@
       "dotnet.native.wasm": "sha256-qR9kvxpEvxj7TYOpJNt6rsgTn3ir9q+4nBKQBSHAgNM="
     },
     "assembly": {
-      "ADV.wasm": "sha256-1l+eOXZN/ysFS8r9g57ERIJ1fMp95BsiRNmFMCJVeEI=",
+      "ADV.wasm": "sha256-jMRgoDKHuiXparD7a5v44e5BAD3JaOJisHaZA3kzku8=",
       "Microsoft.VisualBasic.Core.wasm": "sha256-ILv/8OClX8yLwaISfWpFFzCmYQXKswFGnKkFG7A5BtE=",
       "MoonSharp.Interpreter.wasm": "sha256-igbZovcHn9/pY+ork5++CIYD/muem54+UeRvp5u47ss=",
       "System.Collections.Concurrent.wasm": "sha256-axi9MeHyG73echLJqGjpMqzrkfuTuMO4xWa8WQV5Xyw=",
